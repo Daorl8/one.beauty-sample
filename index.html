@@ -1,0 +1,381 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>원뷰티 One Beauty | 창원 상남동 속눈썹 연장 · 펌 전문</title>
+<meta name="description" content="창원 상남동 창원코아상가 1층, 속눈썹 연장 · 펌 전문 원뷰티. 1:1 눈매 맞춤 시술, 100% 예약제 · 당일 예약 가능. 지하주차장 3시간 무료." />
+<link rel="canonical" href="https://one-beauty-sample.lgt3232.workers.dev/" />
+<meta property="og:type" content="website" />
+<meta property="og:locale" content="ko_KR" />
+<meta property="og:site_name" content="원뷰티 One Beauty" />
+<meta property="og:title" content="One Beauty · 속눈썹 연장 · 펌 전문" />
+<meta property="og:description" content="창원 상남동 1인 속눈썹샵 · 1:1 눈매 맞춤 시술 · 100% 예약제 · 당일 예약 가능" />
+<meta property="og:url" content="https://one-beauty-sample.lgt3232.workers.dev/" />
+<meta property="og:image" content="https://one-beauty-sample.lgt3232.workers.dev/og-onebeauty.jpg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="theme-color" content="#FAF5EE" />
+<link rel="icon" href="favicon.png" type="image/png" />
+<link rel="preload" href="ob-cormorant-v01.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="ob-hero.webp" as="image" />
+<!-- 시안 도메인 = one-beauty-sample.lgt3232.workers.dev (폴더 이름의 점 → 하이픈 · R-15). 고객 인계 시 grep lgt3232 → canonical · og:url · og:image · JSON-LD 치환 -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BeautySalon",
+  "name": "원뷰티 One Beauty",
+  "url": "https://one-beauty-sample.lgt3232.workers.dev/",
+  "image": "https://one-beauty-sample.lgt3232.workers.dev/og-onebeauty.jpg",
+  "telephone": "+82-10-9488-1139",
+  "address": { "@type": "PostalAddress", "streetAddress": "상남로 71 창원코아상가 1층 137호", "addressLocality": "창원시 성산구", "addressRegion": "경상남도", "addressCountry": "KR" },
+  "sameAs": ["https://www.instagram.com/one.__.beauty/", "https://pf.kakao.com/_jpimX"]
+}
+</script>
+<style>
+@font-face{ font-family:"OB Serif"; font-weight:500; font-display:swap; src:url("ob-cormorant-v01.woff2") format("woff2"); }
+@font-face{ font-family:"OB Sans"; font-weight:300 600; font-display:swap; src:url("ob-pretendard-v01.woff2") format("woff2"); }
+
+:root{
+  --cream:#FAF5EE;      /* 전단 바탕 크림 */
+  --cream-2:#F2EAE0;
+  --taupe:#9A8272;      /* 전단 테두리 모카 토프 · 큰 면 · 장식만(글자 X) */
+  --mocha:#6B5547;      /* 라벨 · 채움 버튼 · 강조 글자 (크림 위 6.7:1) */
+  --ink:#2E2622;        /* 본문 제목 */
+  --soft:#6A5E56;       /* 본문 보조 (크림 위 5.9:1) */
+  --line:#E3D8CC;
+  --serif:"OB Serif","OB Sans",Georgia,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+  --sans:"OB Sans",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+  --wrap:1120px;
+  --r:2px;
+}
+*,*::before,*::after{ box-sizing:border-box; }
+html{ -webkit-text-size-adjust:100%; }
+body{ margin:0; background:var(--cream); color:var(--ink); font-family:var(--sans); font-weight:400; font-size:16px; line-height:1.8; word-break:keep-all; overflow-wrap:break-word; }
+img{ max-width:100%; height:auto; display:block; }
+a{ color:inherit; text-decoration:none; }
+h1,h2,h3,p{ margin:0; }
+:focus-visible{ outline:2px solid var(--mocha); outline-offset:3px; }
+.wrap{ width:min(100% - 40px, var(--wrap)); margin:0 auto; }
+.sec{ padding:96px 0; }
+@media (min-width:900px){ .sec{ padding:132px 0; } }
+.alt{ background:var(--cream-2); }
+.nw{ white-space:nowrap; }
+
+.label{ font-family:var(--sans); font-weight:500; font-size:.72rem; line-height:1.5; letter-spacing:.22em; text-transform:uppercase; color:var(--mocha); }
+.h2{ margin-top:12px; font-family:var(--serif); font-weight:500; font-size:clamp(2.4rem,6vw,3.6rem); line-height:1.05; letter-spacing:.04em; }
+.sub{ margin-top:10px; font-weight:300; font-size:.98rem; color:var(--soft); }
+.head{ text-align:center; margin-bottom:52px; }
+.head::after{ content:""; display:block; width:1px; height:36px; margin:22px auto 0; background:var(--taupe); }
+
+.btn{ display:inline-flex; align-items:center; justify-content:center; min-height:52px; padding:0 26px; border:1px solid var(--mocha); border-radius:var(--r); font-weight:500; font-size:.92rem; letter-spacing:.04em; color:var(--mocha); background:transparent; transition:background .2s ease, color .2s ease, transform .15s ease; }
+.btn.fill{ background:var(--mocha); color:#fff; }
+.btn:active{ transform:scale(.98); }
+@media (hover:hover){ .btn:not(.fill):hover{ background:var(--mocha); color:#fff; } .btn.fill:hover{ background:#5A473B; } }
+
+/* 헤더 */
+.top{ position:sticky; top:0; z-index:50; background:rgba(250,245,238,.96); border-bottom:1px solid var(--line); }
+.top .wrap{ display:flex; align-items:center; justify-content:space-between; gap:16px; min-height:64px; }
+.brand{ font-family:var(--serif); font-weight:500; font-size:1.5rem; letter-spacing:.06em; line-height:1; }
+.nav{ display:none; gap:34px; font-weight:500; font-size:.74rem; letter-spacing:.2em; }
+@media (min-width:900px){ .nav{ display:flex; } }
+@media (hover:hover){ .nav a:hover{ color:var(--mocha); } }
+.top .btn{ min-height:40px; padding:0 16px; font-size:.82rem; }
+@media (max-width:899.98px){ .top .btn{ display:none; } }
+
+/* 히어로 */
+.hero .wrap{ display:grid; gap:40px; padding:44px 0 88px; align-items:center; }
+@media (min-width:900px){ .hero .wrap{ grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:80px; padding:80px 0 128px; } }
+.hero h1{ margin-top:16px; font-family:var(--serif); font-weight:500; font-size:clamp(3.4rem,10vw,6rem); line-height:.95; letter-spacing:.03em; }
+.hero .what{ margin-top:22px; font-weight:500; font-size:clamp(1.15rem,3.4vw,1.4rem); line-height:1.5; }
+.hero .lead{ margin-top:14px; max-width:26em; font-weight:300; color:var(--soft); }
+.tags{ display:flex; flex-wrap:wrap; gap:8px; margin:24px 0 0; padding:0; list-style:none; }
+.tags li{ padding:6px 14px; border:1px solid var(--taupe); border-radius:var(--r); font-size:.84rem; color:var(--mocha); }
+.hero .cta{ display:flex; flex-wrap:wrap; gap:10px; margin-top:30px; }
+.arch{ margin:0; border-radius:999px 999px var(--r) var(--r); overflow:hidden; background:var(--cream-2); }
+.hero .arch{ width:min(100%,460px); justify-self:center; border:1px solid var(--taupe); padding:10px; background:var(--cream); }
+.hero .arch img{ width:100%; aspect-ratio:15/16; object-fit:cover; border-radius:999px 999px var(--r) var(--r); }
+@media (max-width:899.98px){ .hero .arch{ order:-1; width:min(82%,380px); } }
+
+/* 포인트 */
+.points{ display:grid; gap:14px; margin:0; padding:0; list-style:none; }
+@media (min-width:800px){ .points{ grid-template-columns:repeat(3,minmax(0,1fr)); gap:20px; } }
+.points li{ padding:34px 28px 32px; background:var(--cream); border:1px solid var(--line); border-radius:var(--r); text-align:center; }
+.points .no{ font-family:var(--serif); font-weight:500; font-variant-numeric:lining-nums; font-size:1.6rem; line-height:1; color:var(--taupe); }
+.points h3{ margin-top:14px; font-weight:600; font-size:1.06rem; line-height:1.5; }
+.points p{ margin-top:8px; font-weight:300; font-size:.92rem; color:var(--soft); }
+
+/* 시술 */
+.lash{ display:grid; gap:56px; }
+.menu{ display:grid; gap:28px; align-items:center; }
+@media (min-width:800px){ .menu{ grid-template-columns:minmax(0,5fr) minmax(0,6fr); gap:64px; } .menu.flip .pic{ order:2; } }
+.menu .pic img{ width:100%; aspect-ratio:4/3; object-fit:cover; border-radius:var(--r); }
+.menu h3{ font-family:var(--serif); font-weight:500; font-size:clamp(1.9rem,4.4vw,2.5rem); line-height:1.1; letter-spacing:.03em; }
+.menu .ko{ display:block; margin-top:6px; font-family:var(--sans); font-weight:500; font-size:1rem; letter-spacing:0; color:var(--mocha); }
+.menu blockquote{ margin:20px 0 0; font-weight:500; font-size:1.06rem; }
+.menu .txt p{ margin-top:12px; font-weight:300; color:var(--soft); }
+.checks{ display:flex; flex-wrap:wrap; gap:8px; margin:20px 0 0; padding:0; list-style:none; }
+.checks li{ padding:5px 12px; background:var(--cream-2); border-radius:var(--r); font-size:.86rem; }
+.ask{ margin-top:52px; padding-top:22px; border-top:1px solid var(--line); text-align:center; font-weight:300; font-size:.92rem; color:var(--soft); }
+
+/* 시술 후 */
+.works{ display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px; }
+@media (min-width:800px){ .works{ grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px; } }
+.works img{ width:100%; aspect-ratio:3/2; object-fit:cover; border-radius:var(--r); }
+.works-note{ margin-top:22px; text-align:center; font-weight:300; font-size:.9rem; color:var(--soft); }
+
+/* 공간 */
+.studio .wrap{ display:grid; gap:44px; }
+@media (min-width:900px){ .studio .wrap{ grid-template-columns:minmax(0,6fr) minmax(0,5fr); gap:72px; align-items:center; } }
+.pics{ display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px; }
+.pics .arch{ grid-row:span 2; }
+.pics .arch img{ width:100%; height:100%; object-fit:cover; }
+.pics img{ width:100%; aspect-ratio:4/3; object-fit:cover; border-radius:var(--r); }
+.studio blockquote{ margin:22px 0 0; font-family:var(--sans); font-weight:500; font-size:clamp(1.2rem,3vw,1.45rem); line-height:1.6; }
+.studio .txt p{ margin-top:16px; font-weight:300; color:var(--soft); }
+.sign{ margin-top:26px; font-weight:500; font-size:.9rem; color:var(--mocha); }
+
+/* 예약 */
+.book{ text-align:center; }
+.book .big{ margin-top:6px; font-weight:600; font-size:clamp(1.4rem,4.4vw,2rem); line-height:1.4; }
+.ways{ display:grid; gap:12px; margin:40px auto 0; max-width:880px; }
+@media (min-width:760px){ .ways{ grid-template-columns:repeat(3,minmax(0,1fr)); } }
+.way{ display:block; padding:26px 20px; background:var(--cream); border:1px solid var(--line); border-radius:var(--r); transition:border-color .2s ease; }
+.way b{ display:block; font-weight:600; font-size:1.02rem; }
+.way span{ display:block; margin-top:6px; font-size:.9rem; color:var(--soft); }
+.way.main{ background:var(--mocha); border-color:var(--mocha); color:#fff; }
+.way.main span{ color:#F2EAE0; }
+@media (hover:hover){ .way:not(.main):hover{ border-color:var(--mocha); } }
+.book .note{ margin-top:22px; font-weight:300; font-size:.9rem; color:var(--soft); }
+
+/* 오시는 길 */
+.visit .wrap{ display:grid; gap:40px; }
+@media (min-width:900px){ .visit .wrap{ grid-template-columns:minmax(0,5fr) minmax(0,6fr); gap:64px; align-items:center; } }
+.visit .head{ text-align:left; margin-bottom:28px; }
+.visit .head::after{ margin-left:0; }
+.info{ margin:0; }
+.info div{ display:grid; grid-template-columns:minmax(0,72px) minmax(0,1fr); gap:12px; padding:15px 0; border-top:1px solid var(--line); }
+.info div:last-child{ border-bottom:1px solid var(--line); }
+.info dt{ font-weight:500; font-size:.86rem; color:var(--mocha); }
+.info dd{ margin:0; }
+.info dd small{ display:block; margin-top:2px; font-size:.88rem; color:var(--soft); }
+.visit .cta{ display:flex; flex-wrap:wrap; gap:10px; margin-top:26px; }
+.map{ width:100%; min-height:320px; height:100%; border:0; border-radius:var(--r); background:var(--cream-2); }
+
+/* 푸터 */
+.foot{ background:#3A2F29; color:#EFE6DC; text-align:center; padding:60px 0 calc(110px + env(safe-area-inset-bottom)); font-size:.88rem; }
+@media (min-width:900px){ .foot{ padding:72px 0; } }
+.foot .brand{ font-size:2rem; }
+.foot .label{ margin-top:10px; color:#CDBBAA; }
+.foot p{ margin-top:6px; color:#CDBBAA; }
+.foot .addr{ margin-top:22px; }
+.foot a{ text-decoration:underline; text-underline-offset:3px; }
+.foot :focus-visible{ outline-color:#EFE6DC; }
+
+/* 모바일 하단 바 */
+.quick{ position:fixed; left:0; right:0; bottom:0; z-index:60; display:grid; grid-template-columns:minmax(0,1.4fr) minmax(0,1fr) minmax(0,1fr); gap:6px; padding:8px 10px calc(8px + env(safe-area-inset-bottom)); background:var(--cream); border-top:1px solid var(--line); }
+.quick a{ display:flex; align-items:center; justify-content:center; min-height:48px; border:1px solid var(--mocha); border-radius:var(--r); font-weight:500; font-size:.9rem; color:var(--mocha); background:var(--cream); }
+.quick a.fill{ background:var(--mocha); color:#fff; }
+@media (min-width:900px){ .quick{ display:none; } }
+
+/* 나타나기 (상태 클래스 is-in · R-57) */
+.js .reveal{ opacity:0; transform:translateY(14px); transition:opacity .7s ease, transform .7s ease; }
+.js .reveal.is-in{ opacity:1; transform:none; }
+@media (prefers-reduced-motion:reduce){ .js .reveal{ transform:none; transition:opacity .4s ease; } }
+@media print{ .js .reveal{ opacity:1; transform:none; } }
+</style>
+<noscript><style>.reveal{ opacity:1 !important; transform:none !important; }</style></noscript>
+<script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="원뷰티 처음으로">One Beauty</a>
+    <nav class="nav" aria-label="주요 메뉴"><a href="#lash">LASH</a><a href="#works">WORKS</a><a href="#studio">STUDIO</a><a href="#visit">VISIT</a></nav>
+    <a class="btn fill" href="https://pf.kakao.com/_jpimX" target="_blank" rel="noopener">카카오채널 예약</a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap">
+      <div class="reveal">
+        <p class="label">Premium Beauty Studio</p>
+        <h1>One Beauty</h1>
+        <p class="what">속눈썹 연장 · 펌 전문</p>
+        <p class="lead">한 분 한 분 정성스럽게, 자연스럽고 예쁜 눈매를 <span class="nw">선물해 드릴게요</span></p>
+        <ul class="tags"><li>1:1 눈매 맞춤 시술</li><li>100% 예약제 · 당일 예약 가능</li></ul>
+        <div class="cta">
+          <a class="btn fill" href="https://pf.kakao.com/_jpimX" target="_blank" rel="noopener">카카오채널 예약</a>
+          <a class="btn" href="tel:01094881139">전화 예약</a>
+        </div>
+      </div>
+      <figure class="arch reveal"><img src="ob-hero.webp" alt="원장님이 고객님께 속눈썹 연장 시술을 하는 모습" width="720" height="768" fetchpriority="high" /></figure>
+    </div>
+  </section>
+
+  <section class="sec alt" id="point" aria-labelledby="point-h">
+    <div class="wrap">
+      <div class="head reveal"><p class="label">원뷰티 Point</p><h2 id="point-h" class="h2">POINT</h2></div>
+      <ul class="points">
+        <li class="reveal"><span class="no">01</span><h3>1:1 맞춤 눈매 디자인 시술</h3><p>고객님 눈매와 속눈썹 상태에 <span class="nw">맞춘 1:1 디자인</span></p></li>
+        <li class="reveal"><span class="no">02</span><h3>이물감 없는 편안한 연장</h3><p>이물감 없이 가볍고 예쁘게 올려드립니다.</p></li>
+        <li class="reveal"><span class="no">03</span><h3>모 손상 최소화 케어</h3><p>꼼꼼한 사후관리</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="sec" id="lash" aria-labelledby="lash-h">
+    <div class="wrap">
+      <div class="head reveal"><p class="label">속눈썹 연장 · 펌</p><h2 id="lash-h" class="h2">LASH</h2></div>
+      <div class="lash">
+        <article class="menu reveal">
+          <div class="pic"><img src="ob-macro.webp" alt="핀셋으로 속눈썹을 한 가닥씩 붙이는 모습" width="636" height="477" loading="lazy" /></div>
+          <div class="txt">
+            <h3>Extension<span class="ko">속눈썹 연장</span></h3>
+            <blockquote>“연장한 티는 싫은데 예뻐지고 싶어요”</blockquote>
+            <p>한 듯 안 한 듯, 내 속눈썹처럼 자연스럽게. 과한 느낌은 덜어내고 눈매는 한층 또렷하게.</p>
+            <ul class="checks"><li>자연스러운 연장</li><li>가벼운 착용감</li><li>눈매 맞춤 디자인</li></ul>
+          </div>
+        </article>
+        <article class="menu flip reveal">
+          <div class="pic"><img src="ob-studio-1.webp" alt="원장님이 누워 있는 고객님의 속눈썹을 시술하는 모습" width="614" height="768" loading="lazy" /></div>
+          <div class="txt">
+            <h3>Lash Lift<span class="ko">속눈썹 펌</span></h3>
+            <blockquote>“너무 바짝 올라가는 건 싫어요.”</blockquote>
+            <p>자연스럽게, 하지만 눈은 또렷하게.</p>
+            <ul class="checks"><li>자연스러운 속눈썹펌</li><li>눈매 맞춤 디자인</li><li>부담 없는 또렷함</li></ul>
+          </div>
+        </article>
+      </div>
+      <p class="ask reveal">시술 금액은 카카오채널 · 인스타 DM으로 <span class="nw">문의해 주세요.</span></p>
+    </div>
+  </section>
+
+  <section class="sec alt" id="works" aria-labelledby="works-h">
+    <div class="wrap">
+      <div class="head reveal"><p class="label">한 올 한 올 섬세하게</p><h2 id="works-h" class="h2">WORKS</h2></div>
+      <div class="works">
+        <img class="reveal" src="ob-w1.webp" alt="속눈썹 연장 시술 후 눈매" width="900" height="600" loading="lazy" />
+        <img class="reveal" src="ob-w2.webp" alt="속눈썹 시술 후 자연스러운 눈매" width="900" height="600" loading="lazy" />
+        <img class="reveal" src="ob-w3.webp" alt="속눈썹 시술 후 또렷한 눈매" width="900" height="600" loading="lazy" />
+        <img class="reveal" src="ob-w4.webp" alt="가닥가닥 포인트를 준 속눈썹 시술 후 눈매" width="900" height="600" loading="lazy" />
+        <img class="reveal" src="ob-w5.webp" alt="속눈썹 시술 후 옆에서 본 눈매" width="900" height="600" loading="lazy" />
+        <img class="reveal" src="ob-w6.webp" alt="속눈썹 시술 후 아래에서 본 눈매" width="900" height="600" loading="lazy" />
+      </div>
+      <p class="works-note reveal">원뷰티에서 시술한 고객님 눈매예요.</p>
+    </div>
+  </section>
+
+  <section class="sec studio" id="studio" aria-labelledby="studio-h">
+    <div class="wrap">
+      <div class="pics reveal">
+        <figure class="arch"><img src="ob-studio-2.webp" alt="편안한 침대에 누운 고객님께 시술하는 모습" width="717" height="538" loading="lazy" /></figure>
+        <img src="ob-gift.webp" alt="시술 후 고객님께 드리는 선물 포장" width="716" height="537" loading="lazy" />
+        <img src="ob-card.webp" alt="ONEBEAUTY 로고가 찍힌 명함" width="900" height="674" loading="lazy" />
+      </div>
+      <div class="txt reveal">
+        <p class="label">꼼꼼한 시술과 편안한 공간</p>
+        <h2 id="studio-h" class="h2">STUDIO</h2>
+        <blockquote>고민하고 준비한 만큼<br />오래 기억에 남는 공간이 되길 바라며</blockquote>
+        <p>시술 끝내고 나갈때 기분 좋으시라고 꼼꼼하게 준비한 선물 포장. 작은 정성이지만 우리 고객님들 마음에 쏙 들었으면 좋겠어요!</p>
+        <p class="sign">1인샵 · 허지원 원장</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec alt book" id="booking" aria-labelledby="book-h">
+    <div class="wrap">
+      <div class="head reveal"><p class="label">예약 안내</p><h2 id="book-h" class="h2">BOOKING</h2></div>
+      <p class="big reveal">100% 예약제 · <span class="nw">당일 예약 가능</span></p>
+      <div class="ways reveal">
+        <a class="way main" href="https://pf.kakao.com/_jpimX" target="_blank" rel="noopener"><b>카카오채널</b><span>원뷰티(Onebeauty)</span></a>
+        <a class="way" href="tel:01094881139"><b>전화</b><span>010-9488-1139</span></a>
+        <a class="way" href="https://www.instagram.com/one.__.beauty/" target="_blank" rel="noopener"><b>인스타 DM</b><span>@one.__.beauty</span></a>
+      </div>
+      <p class="note reveal">예약 및 문의 DM, 카카오채널 원뷰티(Onebeauty)</p>
+    </div>
+  </section>
+
+  <section class="sec visit" id="visit" aria-labelledby="visit-h">
+    <div class="wrap">
+      <div class="reveal">
+        <div class="head"><p class="label">오시는 길</p><h2 id="visit-h" class="h2">VISIT</h2></div>
+        <dl class="info">
+          <div><dt>주소</dt><dd>경남 창원시 성산구 상남로 71<small>창원코아상가 1층 137호</small></dd></div>
+          <div><dt>주차</dt><dd>주차가능<small>지하주차장 3시간무료</small></dd></div>
+          <div><dt>전화</dt><dd><a href="tel:01094881139">010-9488-1139</a></dd></div>
+        </dl>
+        <div class="cta">
+          <a class="btn fill" href="https://map.kakao.com/link/search/%EC%B0%BD%EC%9B%90%EC%BD%94%EC%95%84%EC%83%81%EA%B0%80" target="_blank" rel="noopener">카카오맵 길찾기</a>
+          <a class="btn" href="https://pf.kakao.com/_jpimX" target="_blank" rel="noopener">카카오채널</a>
+        </div>
+      </div>
+      <iframe class="map reveal" title="원뷰티 위치 지도" src="https://www.google.com/maps?q=%EC%B0%BD%EC%9B%90%EC%BD%94%EC%95%84%EC%83%81%EA%B0%80&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p class="brand">One Beauty</p>
+    <p class="label">Premium Beauty Studio</p>
+    <p class="addr">경남 창원시 성산구 상남로 71 <span class="nw">창원코아상가 1층 137호</span></p>
+    <p><a href="tel:01094881139">010-9488-1139</a> · <a href="https://www.instagram.com/one.__.beauty/" target="_blank" rel="noopener">@one.__.beauty</a></p>
+    <p>© One Beauty</p>
+  </div>
+</footer>
+
+<div class="quick" aria-label="빠른 예약">
+  <a class="fill" href="https://pf.kakao.com/_jpimX" target="_blank" rel="noopener">카톡 예약</a>
+  <a href="tel:01094881139">전화</a>
+  <a href="https://www.instagram.com/one.__.beauty/" target="_blank" rel="noopener">인스타</a>
+</div>
+
+<script>
+(function(){
+  /* 나타나기: 사진 로드 후 · 폰트 준비 후 시작 · 바닥 안전망 */
+  function show(el){
+    if(el._wait) return;
+    var imgs=el.tagName==='IMG'?[el]:[].slice.call(el.querySelectorAll('img'));
+    var left=imgs.filter(function(i){ return !i.complete; });
+    if(!left.length){ el.classList.add('is-in'); return; }
+    el._wait=true; var n=left.length;
+    var fin=function(){ if(--n<=0) el.classList.add('is-in'); };
+    left.forEach(function(i){ if(i.loading==='lazy') i.loading='eager'; i.addEventListener('load',fin,{once:true}); i.addEventListener('error',fin,{once:true}); });
+    setTimeout(function(){ el.classList.add('is-in'); },2500);
+  }
+  var pending=[].slice.call(document.querySelectorAll('.reveal')), t, started=false;
+  function tick(){
+    if(!pending.length){ clearInterval(t); return; }
+    if(window.innerHeight + window.pageYOffset >= document.documentElement.scrollHeight - 4){ pending.forEach(show); pending=[]; return; }
+    var line=window.innerHeight*0.92;
+    pending=pending.filter(function(el){ if(el.getBoundingClientRect().top < line){ show(el); return false; } return true; });
+  }
+  function start(){ if(started) return; started=true; tick(); t=setInterval(tick,120); }
+  if(document.fonts && document.fonts.ready){ document.fonts.ready.then(start); }
+  setTimeout(start,1200);
+
+  /* 앵커 이동(R-25): '동작 줄이기'에서도 rAF로 직접 이동 · 1초 폴백 · 휠/터치면 중단 · 끝나면 섹션으로 포커스 */
+  document.addEventListener('click',function(e){
+    var a=e.target.closest ? e.target.closest('a[href^="#"]') : null; if(!a) return;
+    var id=a.getAttribute('href'); if(id.length<2) return;
+    var el=document.querySelector(id); if(!el) return;
+    e.preventDefault();
+    var head=document.querySelector('.top'); var off=(head ? head.getBoundingClientRect().height : 0)+10;
+    var y0=window.pageYOffset, y1=(id==='#top') ? 0 : Math.max(0, el.getBoundingClientRect().top+y0-off);
+    var dur=650, s0=null, done=false;
+    function ease(p){ return p<.5 ? 4*p*p*p : 1-Math.pow(-2*p+2,3)/2; }
+    function stop(){ done=true; window.removeEventListener('wheel',stop); window.removeEventListener('touchstart',stop); }
+    function finish(){ stop(); if(!el.hasAttribute('tabindex')){ el.setAttribute('tabindex','-1'); } el.focus({preventScroll:true}); }
+    window.addEventListener('wheel',stop,{passive:true}); window.addEventListener('touchstart',stop,{passive:true});
+    function step(ts){ if(done) return; if(s0===null) s0=ts; var p=Math.min((ts-s0)/dur,1); window.scrollTo(0, y0+(y1-y0)*ease(p)); if(p<1){ requestAnimationFrame(step); } else { finish(); } }
+    requestAnimationFrame(step);
+    setTimeout(function(){ if(!done){ window.scrollTo(0,y1); finish(); } }, dur+300);
+    if(history.pushState){ history.pushState(null,'',id); }
+  });
+})();
+</script>
+</body>
+</html>
