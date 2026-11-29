@@ -61,6 +61,9 @@ h1,h2,h3,p{ margin:0; }
 .sec{ padding:96px 0; }
 @media (min-width:900px){ .sec{ padding:132px 0; } }
 .alt{ background:var(--cream-2); }
+/* 해시 주소 첫 진입도 헤더(+모바일 링크 줄) 아래로(R-60 · v0.1.2) */
+section[id]{ scroll-margin-top:117px; }
+@media (min-width:900px){ section[id]{ scroll-margin-top:75px; } }
 .nw{ white-space:nowrap; }
 
 .label{ font-family:var(--sans); font-weight:500; font-size:.72rem; line-height:1.5; letter-spacing:.22em; text-transform:uppercase; color:var(--mocha); }
@@ -139,7 +142,7 @@ h1,h2,h3,p{ margin:0; }
 .pics .arch img{ width:100%; height:100%; object-fit:cover; }
 .pics img{ width:100%; aspect-ratio:4/3; object-fit:cover; border-radius:var(--r); }
 .studio blockquote{ margin:22px 0 0; font-family:var(--sans); font-weight:500; font-size:clamp(1.2rem,3vw,1.45rem); line-height:1.6; }
-.studio .txt p{ margin-top:16px; font-weight:300; color:var(--soft); }
+.studio .txt p:not(.label):not(.sign){ margin-top:16px; font-weight:300; color:var(--soft); }  /* 라벨 · 서명은 제외(v0.1.2) */
 .sign{ margin-top:26px; font-weight:500; font-size:.9rem; color:var(--mocha); }
 
 /* 예약 */
@@ -172,7 +175,7 @@ h1,h2,h3,p{ margin:0; }
 /* 푸터 */
 .foot{ background:#3A2F29; color:#EFE6DC; text-align:center; padding:60px 0 calc(110px + env(safe-area-inset-bottom)); font-size:.88rem; }
 @media (min-width:900px){ .foot{ padding:72px 0; } }
-.foot .brand{ font-size:2rem; }
+.foot .brand{ font-size:2rem; color:#EFE6DC; }
 .foot .label{ margin-top:10px; color:#CDBBAA; }
 .foot p{ margin-top:6px; color:#CDBBAA; }
 .foot .addr{ margin-top:22px; }
